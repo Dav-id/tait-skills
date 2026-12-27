@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tait",
+  "displayName": "Tait Skills",
+  "version": "0.1.0",
+  "description": "A curated collection of reusable AI skills distilled from talks, articles, and frameworks—starting with stakeholder data storytelling.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Turn our latest product improvement and metrics into a stakeholder data story for an executive review",
+    "Help me frame technical test results as business value (Money, Market, or Exposure) for a budget pitch",
+    "Draft a three-act narrative outline to pitch a time-boxed pilot to non-technical stakeholders"
+  ],
+  "author": {
+    "name": "David Tait",
+    "url": "https://github.com/Dav-id"
+  },
+  "homepage": "https://github.com/Dav-id/tait-skills#readme",
+  "repository": "https://github.com/Dav-id/tait-skills",
+  "keywords": [
+    "skills",
+    "data-storytelling",
+    "stakeholder-communication",
+    "presentations",
+    "frameworks"
+  ]
+}

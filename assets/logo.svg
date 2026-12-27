@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Tait Skills logo">
+  <defs>
+    <linearGradient id="tait-bg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312E81" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#tait-bg)" stroke="#A5B4FC" stroke-opacity="0.35" stroke-width="2" />
+  <path d="M36 42h56v12H70v38H58V54H36V42z" fill="#FFFFFF" />
+  <path d="M90 66l2.8 6.2L99 75l-6.2 2.8L90 84l-2.8-6.2L81 75l6.2-2.8L90 66z" fill="#38BDF8" />
+</svg>
