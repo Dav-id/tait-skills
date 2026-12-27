@@ -1,10 +1,10 @@
 # Tait Skills (`tait`)
 
-A multi-platform plugin and reusable collection of AI skills distilled from talks, articles, frameworks, and notes—supporting both **Claude Code** (`/tait:<skill-name>`) and **Google Antigravity** (`/<skill-name>`) from a single shared `skills/` directory. Source material is synthesized in Gemini / NotebookLM, then authored, versioned, and tested here in GitHub.
+A multi-platform plugin and reusable collection of AI skills distilled from talks, articles, frameworks, and notes—supporting **Claude Code** (`/tait:<skill-name>`), **Google Antigravity** (`/<skill-name>`), and **Gemini** (Gemini CLI and Gemini Web) from a single shared `skills/` directory. Source material is synthesized in Gemini / NotebookLM, then authored, versioned, and tested here in GitHub.
 
 ## Skills Index
 
-| Skill | Claude Code | Antigravity | Summary | Source |
+| Skill | Claude Code | Antigravity / Gemini | Summary | Source |
 | :--- | :--- | :--- | :--- | :--- |
 | [data-storytelling](./skills/data-storytelling/SKILL.md) | `/tait:data-storytelling` | `/data-storytelling` | Turn product improvements and supporting data into persuasive stakeholder data stories for budget meetings, executive reviews, and buy-in pitches. | [Why Proving Your Product Got Better Isn't Enough to Secure Buy-In — Duarte, Inc.](https://www.youtube.com/watch?v=8ULC4yjslZs) |
 
@@ -54,6 +54,28 @@ ln -s /path/to/tait-skills ~/.gemini/config/plugins/tait
 
 Invoke skills via `/<skill-name>` (for example, `/data-storytelling`) or let Antigravity load them automatically from natural-language prompts. In the Antigravity UI, these skills are grouped under the **Tait Skills** (`tait`) plugin in **Plugins > Installed**.
 
+### Gemini
+
+**Gemini CLI (Extension — full collection with updates):**
+
+```bash
+gemini extensions install https://github.com/Dav-id/tait-skills --auto-update
+```
+
+Local live-link for development:
+
+```bash
+gemini extensions link X:\Source\tait-skills
+```
+
+*(Or install skills only without the extension: `gemini skills install https://github.com/Dav-id/tait-skills.git`.)*
+
+**Gemini Web / App (`gemini.google.com`):**
+
+1. Open [gemini.google.com](https://gemini.google.com) → **Menu → Customize → Skills**.
+2. Add/import a skill and upload `skills/<skill-name>/SKILL.md` (or a `.zip` of the skill folder if it includes `references/` or `assets/`).
+3. Review the parsed metadata and save.
+
 ## Repository Structure
 
 ```text
@@ -65,6 +87,7 @@ tait-skills/
 │   └── plugin.json
 ├── assets/
 │   └── logo.svg
+├── gemini-extension.json
 ├── README.md
 └── skills/
     └── <skill-name>/
@@ -75,5 +98,5 @@ tait-skills/
 
 1. Create `skills/<skill-name>/SKILL.md` with a lowercase `kebab-case` folder name matching the YAML frontmatter `name` and a clear third-person `description`.
 2. Add optional `references/`, `scripts/`, or `examples/` subfolders inside the skill directory as needed.
-3. Update the **Skills Index** table in `README.md` (and keep `version` in sync across `.antigravity-plugin/plugin.json` and `.claude-plugin/plugin.json` when releasing).
+3. Update the **Skills Index** table in `README.md` (and keep `version` in sync across `.antigravity-plugin/plugin.json`, `.claude-plugin/plugin.json`, and `gemini-extension.json` when releasing).
 4. Validate with `claude plugin validate --strict .`, then commit and push to `Dav-id/tait-skills`.
