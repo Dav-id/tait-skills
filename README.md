@@ -1,22 +1,42 @@
 # Tait Skills (`tait`)
 
-An Antigravity plugin and reusable collection of AI skills distilled from talks, articles, frameworks, and notes. Source material is synthesized in Gemini / NotebookLM, then authored, versioned, and tested here in Antigravity and GitHub.
+A multi-platform plugin and reusable collection of AI skills distilled from talks, articles, frameworks, and notes—supporting both **Claude Code** (`/tait:<skill-name>`) and **Google Antigravity** (`/<skill-name>`) from a single shared `skills/` directory. Source material is synthesized in Gemini / NotebookLM, then authored, versioned, and tested here in GitHub.
 
 ## Skills Index
 
-| Skill | Slash Command | Summary | Source |
-| :--- | :--- | :--- | :--- |
-| [data-storytelling](./skills/data-storytelling/SKILL.md) | `/data-storytelling` | Turn product improvements and supporting data into persuasive stakeholder data stories for budget meetings, executive reviews, and buy-in pitches. | [Why Proving Your Product Got Better Isn't Enough to Secure Buy-In — Duarte, Inc.](https://www.youtube.com/watch?v=8ULC4yjslZs) |
+| Skill | Claude Code | Antigravity | Summary | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| [data-storytelling](./skills/data-storytelling/SKILL.md) | `/tait:data-storytelling` | `/data-storytelling` | Turn product improvements and supporting data into persuasive stakeholder data stories for budget meetings, executive reviews, and buy-in pitches. | [Why Proving Your Product Got Better Isn't Enough to Secure Buy-In — Duarte, Inc.](https://www.youtube.com/watch?v=8ULC4yjslZs) |
 
 ## Installation & Usage
 
-### Antigravity CLI
+### Claude Code
+
+**From GitHub:**
+
+```bash
+claude plugin marketplace add Dav-id/tait-skills
+claude plugin install tait@tait-skills
+```
+
+**Local live-linked install:**
+
+```bash
+claude plugin marketplace add X:\Source\tait-skills
+claude plugin install tait@tait-skills
+```
+
+Invoke skills with the `/tait:` namespace prefix (for example, `/tait:data-storytelling`).
+
+### Google Antigravity
+
+**Antigravity CLI:**
 
 ```bash
 agy plugin install https://github.com/Dav-id/tait-skills
 ```
 
-### Local Live-Linked Install (Antigravity App)
+**Local live-linked install (Antigravity App):**
 
 Link this repository into your global Antigravity plugins directory so edits take effect immediately across all workspaces:
 
@@ -32,21 +52,20 @@ New-Item -ItemType Junction -Path "$env:USERPROFILE\.gemini\config\plugins\tait"
 ln -s /path/to/tait-skills ~/.gemini/config/plugins/tait
 ```
 
-### Invoking Skills
-
-- **Explicit slash command:** Type `/<skill-name>` in chat (for example, `/data-storytelling`).
-- **Autonomous invocation:** Describe the task naturally; Antigravity loads the matching skill automatically based on its `description`.
-
-In the Antigravity UI, these skills are grouped under the **Tait Skills** (`tait`) plugin in **Plugins > Installed**.
+Invoke skills via `/<skill-name>` (for example, `/data-storytelling`) or let Antigravity load them automatically from natural-language prompts. In the Antigravity UI, these skills are grouped under the **Tait Skills** (`tait`) plugin in **Plugins > Installed**.
 
 ## Repository Structure
 
 ```text
 tait-skills/
-├── plugin.json
-├── README.md
+├── .antigravity-plugin/
+│   └── plugin.json
+├── .claude-plugin/
+│   ├── marketplace.json
+│   └── plugin.json
 ├── assets/
 │   └── logo.svg
+├── README.md
 └── skills/
     └── <skill-name>/
         └── SKILL.md
@@ -55,6 +74,6 @@ tait-skills/
 ## Adding a New Skill
 
 1. Create `skills/<skill-name>/SKILL.md` with a lowercase `kebab-case` folder name matching the YAML frontmatter `name` and a clear third-person `description`.
-2. Put bulky docs, scripts, or sample outputs in optional `references/`, `scripts/`, or `examples/` subfolders inside the skill directory.
-3. Add the skill to the **Skills Index** table in `README.md` (and update `version` / `suggestedPrompts` in `plugin.json` when appropriate).
-4. Commit and push to `Dav-id/tait-skills` (changes take effect immediately in Antigravity when locally linked).
+2. Add optional `references/`, `scripts/`, or `examples/` subfolders inside the skill directory as needed.
+3. Update the **Skills Index** table in `README.md` (and keep `version` in sync across `.antigravity-plugin/plugin.json` and `.claude-plugin/plugin.json` when releasing).
+4. Validate with `claude plugin validate --strict .`, then commit and push to `Dav-id/tait-skills`.

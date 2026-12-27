@@ -1,0 +1,19 @@
+{
+  "name": "tait",
+  "displayName": "Tait Skills",
+  "version": "0.1.0",
+  "description": "A curated collection of reusable AI skills distilled from talks, articles, and frameworks—starting with stakeholder data storytelling.",
+  "author": {
+    "name": "David Tait",
+    "url": "https://github.com/Dav-id"
+  },
+  "homepage": "https://github.com/Dav-id/tait-skills#readme",
+  "repository": "https://github.com/Dav-id/tait-skills",
+  "keywords": [
+    "skills",
+    "data-storytelling",
+    "stakeholder-communication",
+    "presentations",
+    "frameworks"
+  ]
+}

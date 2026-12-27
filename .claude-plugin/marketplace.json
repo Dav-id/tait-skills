@@ -1,0 +1,15 @@
+{
+  "name": "tait-skills",
+  "description": "Reusable collection of distilled AI skills under the /tait: namespace",
+  "owner": {
+    "name": "David Tait",
+    "url": "https://github.com/Dav-id"
+  },
+  "plugins": [
+    {
+      "name": "tait",
+      "source": "./",
+      "description": "A curated collection of reusable AI skills distilled from talks, articles, and frameworks—starting with stakeholder data storytelling."
+    }
+  ]
+}
