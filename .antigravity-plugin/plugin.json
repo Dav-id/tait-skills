@@ -2,13 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tait",
   "displayName": "Tait Skills",
-  "version": "0.1.0",
-  "description": "A curated collection of reusable AI skills distilled from talks, articles, and frameworks—starting with stakeholder data storytelling.",
+  "version": "0.2.0",
+  "description": "A curated collection of reusable AI skills distilled from talks, articles, and frameworks—covering stakeholder data storytelling and slide review.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Turn our latest product improvement and metrics into a stakeholder data story for an executive review",
-    "Help me frame technical test results as business value (Money, Market, or Exposure) for a budget pitch",
-    "Draft a three-act narrative outline to pitch a time-boxed pilot to non-technical stakeholders"
+    "Review my presentation slides against the 3-second Glance Test and five core slide design principles",
+    "Help me frame technical test results as business value (Money, Market, or Exposure) for a budget pitch"
   ],
   "author": {
     "name": "David Tait",
@@ -19,6 +19,8 @@
   "keywords": [
     "skills",
     "data-storytelling",
+    "slide-review",
+    "slide-design",
     "stakeholder-communication",
     "presentations",
     "frameworks"

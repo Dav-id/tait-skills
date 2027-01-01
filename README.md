@@ -7,6 +7,7 @@ A multi-platform plugin and reusable collection of AI skills distilled from talk
 | Skill | Claude Code | Antigravity / Gemini | Summary | Source |
 | :--- | :--- | :--- | :--- | :--- |
 | [data-storytelling](./skills/data-storytelling/SKILL.md) | `/tait:data-storytelling` | `/data-storytelling` | Turn product improvements and supporting data into persuasive stakeholder data stories for budget meetings, executive reviews, and buy-in pitches. | [Why Proving Your Product Got Better Isn't Enough to Secure Buy-In — Duarte, Inc.](https://www.youtube.com/watch?v=8ULC4yjslZs) |
+| [slide-review](./skills/slide-review/SKILL.md) | `/tait:slide-review` | `/slide-review` | Review presentation slides and decks against the 3-second Glance Test, single-idea focus, and five core design principles (contrast, white space, color, hierarchy, and eye flow). | [5 CRITICAL Slide Design Principles Top Presenters Always Use — Duarte, Inc.](https://www.youtube.com/watch?v=ZtUfK_H1Zrc) |
 
 ## Installation & Usage
 
