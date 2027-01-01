@@ -8,6 +8,7 @@ A multi-platform plugin and reusable collection of AI skills distilled from talk
 | :--- | :--- | :--- | :--- | :--- |
 | [data-storytelling](./skills/data-storytelling/SKILL.md) | `/tait:data-storytelling` | `/data-storytelling` | Turn product improvements and supporting data into persuasive stakeholder data stories for budget meetings, executive reviews, and buy-in pitches. | [Why Proving Your Product Got Better Isn't Enough to Secure Buy-In — Duarte, Inc.](https://www.youtube.com/watch?v=8ULC4yjslZs) |
 | [slide-review](./skills/slide-review/SKILL.md) | `/tait:slide-review` | `/slide-review` | Review presentation slides and decks against the 3-second Glance Test, single-idea focus, and five core design principles (contrast, white space, color, hierarchy, and eye flow). | [5 CRITICAL Slide Design Principles Top Presenters Always Use — Duarte, Inc.](https://www.youtube.com/watch?v=ZtUfK_H1Zrc) |
+| [tait-skills](./skills/tait-skills/SKILL.md) | `/tait:tait-skills` | `/tait-skills` | List and explain all available skills in this collection, what they do, and how to use them. | Built-in index |
 
 ## Installation & Usage
 
@@ -99,5 +100,5 @@ tait-skills/
 
 1. Create `skills/<skill-name>/SKILL.md` with a lowercase `kebab-case` folder name matching the YAML frontmatter `name` and a clear third-person `description`.
 2. Add optional `references/`, `scripts/`, or `examples/` subfolders inside the skill directory as needed.
-3. Update the **Skills Index** table in `README.md` (and keep `version` in sync across `.antigravity-plugin/plugin.json`, `.claude-plugin/plugin.json`, and `gemini-extension.json` when releasing).
+3. Update the **Skills Index** table in `README.md` and the **Built-In Catalog Fallback** in `skills/tait-skills/SKILL.md` (and keep `version` in sync across `.antigravity-plugin/plugin.json`, `.claude-plugin/plugin.json`, and `gemini-extension.json` when releasing).
 4. Validate with `claude plugin validate --strict .`, then commit and push to `Dav-id/tait-skills`.
